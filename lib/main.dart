@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:typed_data';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -12,7 +13,6 @@ import 'package:qr_flutter/qr_flutter.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:myapp/setup_screen.dart';
 import 'package:workmanager/workmanager.dart';
-import 'package:qr_code_tools/qr_code_tools.dart';
 
 const updateQrTask = "updateQrTask";
 
@@ -53,8 +53,25 @@ Future<void> _updateWidgetInBackground() async {
 Future<Uint8List?> _generateQrImageBytes(String qrData,
     {double widgetSize = 250.0}) async {
   try {
-    final data = await QrCodeToolsPlugin.generateQrCode(data: qrData, size: widgetSize.toInt());
-    return data?.buffer.asUint8List();
+    final qrCode = QrCode.fromData(
+      data: qrData,
+      errorCorrectLevel: QrErrorCorrectLevel.L,
+    );
+
+    final painter = QrPainter.withQr(
+      qr: qrCode,
+      gapless: true,
+      embeddedImageStyle: null,
+      embeddedImage: null,
+    );
+
+    final pictureRecorder = ui.PictureRecorder();
+    final canvas = Canvas(pictureRecorder);
+    painter.paint(canvas, Size(widgetSize, widgetSize));
+    final picture = pictureRecorder.endRecording();
+    final img = await picture.toImage(widgetSize.toInt(), widgetSize.toInt());
+    final byteData = await img.toByteData(format: ui.ImageByteFormat.png);
+    return byteData?.buffer.asUint8List();
   } catch (e) {
     debugPrint("Error generating QR image: $e");
     return null;
@@ -65,7 +82,6 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Workmanager().initialize(
     callbackDispatcher,
-    isInDebugMode: false,
   );
   await Workmanager().registerPeriodicTask(
     "1",
@@ -151,6 +167,7 @@ class _MyHomePageState extends State<MyHomePage> {
   String _qrData = '';
   final TextEditingController _emailController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
+  final TextEditingController _idController = TextEditingController();
   bool _rememberMe = false;
 
   @override
@@ -283,7 +300,7 @@ class _MyHomePageState extends State<MyHomePage> {
                       _passwordController.text,
                     );
 
-                    if (!context.mounted) return;
+                    if (!mounted) return;
 
                     setState(() {
                       isLoading = false;
@@ -298,6 +315,7 @@ class _MyHomePageState extends State<MyHomePage> {
                       } else {
                         await _clearCredentials();
                       }
+                      if (!mounted) return;
                       Navigator.of(context).pop();
                       Navigator.push(
                         context,
@@ -306,6 +324,7 @@ class _MyHomePageState extends State<MyHomePage> {
                         ),
                       );
                     } else {
+                      if (!mounted) return;
                       ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(
                           content: Text('Failed to fetch attendance data.'),
@@ -341,6 +360,54 @@ class _MyHomePageState extends State<MyHomePage> {
     } catch (e) {
       return null;
     }
+  }
+
+  Future<void> _showEditIdDialog() async {
+    _idController.text = _studentId ?? '';
+    return showDialog<void>(
+      context: context,
+      barrierDismissible: false, // user must tap button!
+      builder: (BuildContext context) {
+        return AlertDialog(
+          title: const Text('Edit Student ID'),
+          content: SingleChildScrollView(
+            child: ListBody(
+              children: <Widget>[
+                TextField(
+                  controller: _idController,
+                  decoration: const InputDecoration(hintText: "Enter your new ID"),
+                ),
+              ],
+            ),
+          ),
+          actions: <Widget>[
+            TextButton(
+              child: const Text('Cancel'),
+              onPressed: () {
+                Navigator.of(context).pop();
+              },
+            ),
+            TextButton(
+              child: const Text('Save'),
+              onPressed: () async {
+                final newId = _idController.text;
+                if (newId.isNotEmpty) {
+                  final prefs = await SharedPreferences.getInstance();
+                  await prefs.setString('studentId', newId);
+                  setState(() {
+                    _studentId = newId;
+                  });
+                  _generateQrData();
+                  if (mounted) {
+                    Navigator.of(context).pop();
+                  }
+                }
+              },
+            ),
+          ],
+        );
+      },
+    );
   }
 
   @override
@@ -395,9 +462,19 @@ class _MyHomePageState extends State<MyHomePage> {
               else
                 const CircularProgressIndicator(),
               const SizedBox(height: 30),
-              Text(
-                'ID: ${_studentId ?? '...'}',
-                style: Theme.of(context).textTheme.bodyMedium,
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Text(
+                    'ID: ${_studentId ?? '...'}',
+                    style: Theme.of(context).textTheme.bodyMedium,
+                  ),
+                  IconButton(
+                    icon: const Icon(Icons.edit),
+                    onPressed: _showEditIdDialog,
+                    tooltip: 'Edit ID',
+                  ),
+                ],
               ),
               const SizedBox(height: 8),
               Text(
