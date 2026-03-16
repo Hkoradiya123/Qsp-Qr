@@ -1,0 +1,10 @@
+-keep class io.flutter.embedding.android.** { *; }
+-keep class io.flutter.plugin.common.** { *; }
+-keep class io.flutter.plugins.** { *; }
+-keep class com.google.android.play.core.** { *; }
+-keep interface com.google.android.play.core.** { *; }
+-keep class com.google.android.play.core.splitcompat.SplitCompatApplication
+-keep class com.google.android.play.core.splitinstall.** { *; }
+-keep interface com.google.android.play.core.splitinstall.** { *; }
+-keep class com.google.android.play.core.tasks.** { *; }
+-keep interface com.google.android.play.core.tasks.** { *; }

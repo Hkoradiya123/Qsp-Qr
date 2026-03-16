@@ -1,0 +1,3 @@
+<resources>
+    <string name="widget_description">Displays the QR code for the current day.</string>
+</resources>

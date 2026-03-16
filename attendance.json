@@ -1,0 +1,2318 @@
+{
+  "studentbatches": [
+    {
+      "id": 2736280,
+      "batchplan": {
+        "id": 42137,
+        "name": "QAH-SJFMND-A17",
+        "course": {
+          "id": 2465,
+          "name": "software testing with java automation - sdet - weekday - fresher - offline",
+          "displayname": "software testing with java automation - sdet"
+        },
+        "demobatch": false,
+        "created_at": "2025-12-30"
+      },
+      "subject": {
+        "id": 7631,
+        "name": "manual - offline - weekday",
+        "displayname": "manual testing"
+      },
+      "branch": {
+        "id": 80,
+        "name": "ahmedabad qspiders"
+      },
+      "trainer": {
+        "id": 3016,
+        "name": "Akshay Sureshrao Warhade"
+      },
+      "mode_of_class": {
+        "id": 1,
+        "name": "offline"
+      },
+      "tentative_start": "2025-12-30T12:00:00Z",
+      "started_at": "2025-12-30T06:32:07.623284Z",
+      "dropout": false,
+      "repeater": false,
+      "demo": false,
+      "blocked": false,
+      "closed": false,
+      "regular_attended": 1,
+      "regular_taken": 10,
+      "presentation_attended": 0,
+      "presentation_taken": 0,
+      "details": [
+        {
+          "id": 1,
+          "date": "2026-01-09T13:09:45.209297545Z",
+          "days": 1,
+          "name": "before 10 days",
+          "given": false,
+          "class_count": 1
+        }
+      ],
+      "attendances": [
+        {
+          "date": "2025-12-30",
+          "sa_id": 0,
+          "att_id": 906630,
+          "status": 2
+        },
+        {
+          "date": "2025-12-31",
+          "sa_id": 0,
+          "att_id": 907915,
+          "status": 2
+        },
+        {
+          "date": "2026-01-02",
+          "sa_id": 0,
+          "att_id": 909570,
+          "status": 2
+        },
+        {
+          "date": "2026-01-03",
+          "sa_id": 0,
+          "att_id": 910876,
+          "status": 2
+        },
+        {
+          "date": "2026-01-05",
+          "sa_id": 0,
+          "att_id": 912414,
+          "status": 2
+        },
+        {
+          "date": "2026-01-06",
+          "sa_id": 0,
+          "att_id": 913795,
+          "status": 2
+        },
+        {
+          "date": "2026-01-07",
+          "sa_id": 0,
+          "att_id": 915157,
+          "status": 2
+        },
+        {
+          "date": "2026-01-08",
+          "sa_id": 0,
+          "att_id": 916561,
+          "status": 2
+        },
+        {
+          "date": "2026-01-09",
+          "sa_id": 33250146,
+          "att_id": 917966,
+          "status": 3
+        },
+        {
+          "date": "2026-01-10",
+          "sa_id": 0,
+          "att_id": 919244,
+          "status": 2
+        }
+      ],
+      "classdurations": [
+        {
+          "date": "2025-12-30",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-31",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-02",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-03",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-05",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-06",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-07",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-08",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-09",
+          "login": "2026-01-09 06:49:50Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-10",
+          "login": "",
+          "logout": ""
+        }
+      ],
+      "premock": null,
+      "finalmock": null,
+      "extend_rc": false
+    },
+    {
+      "id": 2647678,
+      "batchplan": {
+        "id": 40821,
+        "name": "PAH-PFFPTD-A18",
+        "course": {
+          "id": 3363,
+          "name": "python full stack - weekday - fresher - offline",
+          "displayname": "python full stack"
+        },
+        "demobatch": false,
+        "created_at": "2025-12-04"
+      },
+      "subject": {
+        "id": 8410,
+        "name": "python - offline - weekday",
+        "displayname": "python"
+      },
+      "branch": {
+        "id": 104,
+        "name": "ahmedabad pyspiders"
+      },
+      "trainer": {
+        "id": 3344,
+        "name": "Yashraj Suryakant Shilwant"
+      },
+      "mode_of_class": {
+        "id": 1,
+        "name": "offline"
+      },
+      "tentative_start": "2025-12-04T10:00:00Z",
+      "started_at": "2025-12-04T05:33:24.689251Z",
+      "dropout": false,
+      "repeater": false,
+      "demo": false,
+      "blocked": false,
+      "closed": false,
+      "regular_attended": 21,
+      "regular_taken": 31,
+      "presentation_attended": 0,
+      "presentation_taken": 0,
+      "details": [
+        {
+          "id": 1,
+          "date": "2025-12-09T12:53:57.67061929Z",
+          "days": 1,
+          "name": "before 10 days",
+          "given": false,
+          "class_count": 1
+        },
+        {
+          "id": 2,
+          "date": "2025-12-22T13:19:47.788080223Z",
+          "days": 11,
+          "name": "after 10 days",
+          "given": false,
+          "class_count": 11
+        }
+      ],
+      "attendances": [
+        {
+          "date": "2025-12-04",
+          "sa_id": 0,
+          "att_id": 878267,
+          "status": 2
+        },
+        {
+          "date": "2025-12-05",
+          "sa_id": 0,
+          "att_id": 879397,
+          "status": 2
+        },
+        {
+          "date": "2025-12-06",
+          "sa_id": 0,
+          "att_id": 880632,
+          "status": 2
+        },
+        {
+          "date": "2025-12-08",
+          "sa_id": 0,
+          "att_id": 881944,
+          "status": 2
+        },
+        {
+          "date": "2025-12-09",
+          "sa_id": 32221303,
+          "att_id": 883983,
+          "status": 3
+        },
+        {
+          "date": "2025-12-10",
+          "sa_id": 32266066,
+          "att_id": 885315,
+          "status": 3
+        },
+        {
+          "date": "2025-12-11",
+          "sa_id": 32306032,
+          "att_id": 886633,
+          "status": 3
+        },
+        {
+          "date": "2025-12-12",
+          "sa_id": 32347738,
+          "att_id": 887957,
+          "status": 3
+        },
+        {
+          "date": "2025-12-13",
+          "sa_id": 32381595,
+          "att_id": 889104,
+          "status": 3
+        },
+        {
+          "date": "2025-12-15",
+          "sa_id": 32421770,
+          "att_id": 890619,
+          "status": 3
+        },
+        {
+          "date": "2025-12-16",
+          "sa_id": 32460914,
+          "att_id": 891888,
+          "status": 3
+        },
+        {
+          "date": "2025-12-17",
+          "sa_id": 0,
+          "att_id": 893198,
+          "status": 2
+        },
+        {
+          "date": "2025-12-18",
+          "sa_id": 32549871,
+          "att_id": 894472,
+          "status": 3
+        },
+        {
+          "date": "2025-12-19",
+          "sa_id": 32590623,
+          "att_id": 895775,
+          "status": 3
+        },
+        {
+          "date": "2025-12-20",
+          "sa_id": 32620180,
+          "att_id": 896931,
+          "status": 3
+        },
+        {
+          "date": "2025-12-22",
+          "sa_id": 32661946,
+          "att_id": 898418,
+          "status": 3
+        },
+        {
+          "date": "2025-12-23",
+          "sa_id": 32703626,
+          "att_id": 899716,
+          "status": 3
+        },
+        {
+          "date": "2025-12-24",
+          "sa_id": 32746871,
+          "att_id": 901023,
+          "status": 3
+        },
+        {
+          "date": "2025-12-26",
+          "sa_id": 0,
+          "att_id": 903156,
+          "status": 2
+        },
+        {
+          "date": "2025-12-27",
+          "sa_id": 0,
+          "att_id": 904354,
+          "status": 2
+        },
+        {
+          "date": "2025-12-29",
+          "sa_id": 32883686,
+          "att_id": 905809,
+          "status": 3
+        },
+        {
+          "date": "2025-12-30",
+          "sa_id": 32926422,
+          "att_id": 907106,
+          "status": 3
+        },
+        {
+          "date": "2025-12-31",
+          "sa_id": 32964314,
+          "att_id": 908402,
+          "status": 3
+        },
+        {
+          "date": "2026-01-02",
+          "sa_id": 0,
+          "att_id": 910071,
+          "status": 2
+        },
+        {
+          "date": "2026-01-03",
+          "sa_id": 33046828,
+          "att_id": 911358,
+          "status": 3
+        },
+        {
+          "date": "2026-01-05",
+          "sa_id": 33091838,
+          "att_id": 912973,
+          "status": 3
+        },
+        {
+          "date": "2026-01-06",
+          "sa_id": 33138188,
+          "att_id": 914316,
+          "status": 3
+        },
+        {
+          "date": "2026-01-07",
+          "sa_id": 0,
+          "att_id": 915664,
+          "status": 2
+        },
+        {
+          "date": "2026-01-08",
+          "sa_id": 33229557,
+          "att_id": 917090,
+          "status": 3
+        },
+        {
+          "date": "2026-01-09",
+          "sa_id": 33246068,
+          "att_id": 917673,
+          "status": 3
+        },
+        {
+          "date": "2026-01-10",
+          "sa_id": 0,
+          "att_id": 919076,
+          "status": 2
+        }
+      ],
+      "classdurations": [
+        {
+          "date": "2025-12-04",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-05",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-06",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-08",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-09",
+          "login": "2025-12-09 12:22:48Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-10",
+          "login": "2025-12-10 12:44:53Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-11",
+          "login": "2025-12-11 11:10:20Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-12",
+          "login": "2025-12-12 11:14:03Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-13",
+          "login": "2025-12-13 12:31:06Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-15",
+          "login": "2025-12-15 12:31:41Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-16",
+          "login": "2025-12-16 11:12:37Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-17",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-18",
+          "login": "2025-12-18 13:08:57Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-19",
+          "login": "2025-12-19 12:11:14Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-20",
+          "login": "2025-12-20 12:00:03Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-22",
+          "login": "2025-12-22 12:40:46Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-23",
+          "login": "2025-12-23 12:40:53Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-24",
+          "login": "2025-12-24 12:27:23Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-26",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-27",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-29",
+          "login": "2025-12-29 12:44:20Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-30",
+          "login": "2025-12-30 12:39:49Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-31",
+          "login": "2025-12-31 11:58:30Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-02",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-03",
+          "login": "2026-01-03 12:34:26Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-05",
+          "login": "2026-01-05 12:41:39Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-06",
+          "login": "2026-01-06 12:47:31Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-07",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-08",
+          "login": "2026-01-08 12:47:44Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-09",
+          "login": "2026-01-09 05:47:14Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-10",
+          "login": "",
+          "logout": ""
+        }
+      ],
+      "premock": null,
+      "finalmock": null,
+      "extend_rc": false
+    },
+    {
+      "id": 2605940,
+      "batchplan": {
+        "id": 40214,
+        "name": "JAH-JFFWBD-A17",
+        "course": {
+          "id": 2463,
+          "name": "java full stack - weekday - fresher - offline",
+          "displayname": "java full stack"
+        },
+        "demobatch": false,
+        "created_at": "2025-11-20"
+      },
+      "subject": {
+        "id": 7629,
+        "name": "web technologies - offline - weekday",
+        "displayname": "web technologies"
+      },
+      "branch": {
+        "id": 81,
+        "name": "ahmedabad jspiders"
+      },
+      "trainer": {
+        "id": 2716,
+        "name": "Rohit Vishwambhar Adhav"
+      },
+      "mode_of_class": {
+        "id": 1,
+        "name": "offline"
+      },
+      "tentative_start": "2025-11-20T16:30:00Z",
+      "started_at": "2025-11-20T11:09:27.638468Z",
+      "dropout": false,
+      "repeater": false,
+      "demo": false,
+      "blocked": false,
+      "closed": false,
+      "regular_attended": 31,
+      "regular_taken": 42,
+      "presentation_attended": 0,
+      "presentation_taken": 0,
+      "details": [
+        {
+          "id": 1,
+          "date": "2025-11-25T13:43:44.630720335Z",
+          "days": 1,
+          "name": "before 10 days",
+          "given": false,
+          "class_count": 1
+        },
+        {
+          "id": 2,
+          "date": "2025-12-12T14:23:56.236191089Z",
+          "days": 11,
+          "name": "after 10 days",
+          "given": false,
+          "class_count": 11
+        }
+      ],
+      "attendances": [
+        {
+          "date": "2025-11-20",
+          "sa_id": 0,
+          "att_id": 863547,
+          "status": 2
+        },
+        {
+          "date": "2025-11-21",
+          "sa_id": 0,
+          "att_id": 864821,
+          "status": 2
+        },
+        {
+          "date": "2025-11-22",
+          "sa_id": 0,
+          "att_id": 865969,
+          "status": 2
+        },
+        {
+          "date": "2025-11-24",
+          "sa_id": 0,
+          "att_id": 867409,
+          "status": 2
+        },
+        {
+          "date": "2025-11-25",
+          "sa_id": 31739695,
+          "att_id": 868452,
+          "status": 3
+        },
+        {
+          "date": "2025-11-26",
+          "sa_id": 31786090,
+          "att_id": 869890,
+          "status": 3
+        },
+        {
+          "date": "2025-11-27",
+          "sa_id": 31831614,
+          "att_id": 871168,
+          "status": 3
+        },
+        {
+          "date": "2025-11-28",
+          "sa_id": 0,
+          "att_id": 872460,
+          "status": 2
+        },
+        {
+          "date": "2025-11-29",
+          "sa_id": 31903761,
+          "att_id": 873587,
+          "status": 3
+        },
+        {
+          "date": "2025-12-01",
+          "sa_id": 0,
+          "att_id": 875063,
+          "status": 2
+        },
+        {
+          "date": "2025-12-02",
+          "sa_id": 31983328,
+          "att_id": 876255,
+          "status": 3
+        },
+        {
+          "date": "2025-12-03",
+          "sa_id": 0,
+          "att_id": 877577,
+          "status": 2
+        },
+        {
+          "date": "2025-12-04",
+          "sa_id": 32067650,
+          "att_id": 878864,
+          "status": 3
+        },
+        {
+          "date": "2025-12-05",
+          "sa_id": 0,
+          "att_id": 880123,
+          "status": 2
+        },
+        {
+          "date": "2025-12-06",
+          "sa_id": 0,
+          "att_id": 881248,
+          "status": 2
+        },
+        {
+          "date": "2025-12-08",
+          "sa_id": 32176471,
+          "att_id": 882710,
+          "status": 3
+        },
+        {
+          "date": "2025-12-09",
+          "sa_id": 32206193,
+          "att_id": 883578,
+          "status": 3
+        },
+        {
+          "date": "2025-12-10",
+          "sa_id": 32248439,
+          "att_id": 884803,
+          "status": 3
+        },
+        {
+          "date": "2025-12-11",
+          "sa_id": 32289206,
+          "att_id": 886169,
+          "status": 3
+        },
+        {
+          "date": "2025-12-12",
+          "sa_id": 32333468,
+          "att_id": 887491,
+          "status": 3
+        },
+        {
+          "date": "2025-12-13",
+          "sa_id": 32369510,
+          "att_id": 888734,
+          "status": 3
+        },
+        {
+          "date": "2025-12-15",
+          "sa_id": 32418643,
+          "att_id": 890370,
+          "status": 3
+        },
+        {
+          "date": "2025-12-16",
+          "sa_id": 32456102,
+          "att_id": 891679,
+          "status": 3
+        },
+        {
+          "date": "2025-12-17",
+          "sa_id": 32497579,
+          "att_id": 892971,
+          "status": 3
+        },
+        {
+          "date": "2025-12-18",
+          "sa_id": 32540922,
+          "att_id": 894284,
+          "status": 3
+        },
+        {
+          "date": "2025-12-19",
+          "sa_id": 32586607,
+          "att_id": 895572,
+          "status": 3
+        },
+        {
+          "date": "2025-12-20",
+          "sa_id": 32615209,
+          "att_id": 896770,
+          "status": 3
+        },
+        {
+          "date": "2025-12-22",
+          "sa_id": 32656426,
+          "att_id": 898189,
+          "status": 3
+        },
+        {
+          "date": "2025-12-23",
+          "sa_id": 32698737,
+          "att_id": 899505,
+          "status": 3
+        },
+        {
+          "date": "2025-12-24",
+          "sa_id": 32742086,
+          "att_id": 900804,
+          "status": 3
+        },
+        {
+          "date": "2025-12-26",
+          "sa_id": 0,
+          "att_id": 902756,
+          "status": 2
+        },
+        {
+          "date": "2025-12-27",
+          "sa_id": 0,
+          "att_id": 904167,
+          "status": 2
+        },
+        {
+          "date": "2025-12-29",
+          "sa_id": 32875978,
+          "att_id": 905588,
+          "status": 3
+        },
+        {
+          "date": "2025-12-30",
+          "sa_id": 32918102,
+          "att_id": 906894,
+          "status": 3
+        },
+        {
+          "date": "2025-12-31",
+          "sa_id": 32958539,
+          "att_id": 908213,
+          "status": 3
+        },
+        {
+          "date": "2026-01-02",
+          "sa_id": 33005783,
+          "att_id": 909845,
+          "status": 3
+        },
+        {
+          "date": "2026-01-03",
+          "sa_id": 33041846,
+          "att_id": 911154,
+          "status": 3
+        },
+        {
+          "date": "2026-01-05",
+          "sa_id": 33083079,
+          "att_id": 912705,
+          "status": 3
+        },
+        {
+          "date": "2026-01-06",
+          "sa_id": 33129909,
+          "att_id": 914094,
+          "status": 3
+        },
+        {
+          "date": "2026-01-07",
+          "sa_id": 33173563,
+          "att_id": 915434,
+          "status": 3
+        },
+        {
+          "date": "2026-01-08",
+          "sa_id": 33221758,
+          "att_id": 916861,
+          "status": 3
+        },
+        {
+          "date": "2026-01-09",
+          "sa_id": 33263072,
+          "att_id": 918195,
+          "status": 3
+        }
+      ],
+      "classdurations": [
+        {
+          "date": "2025-11-20",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-21",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-22",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-24",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-25",
+          "login": "2025-11-25 11:18:04Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-26",
+          "login": "2025-11-26 11:22:27Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-27",
+          "login": "2025-11-27 12:17:39Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-28",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-29",
+          "login": "2025-11-29 11:14:30Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-01",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-02",
+          "login": "2025-12-02 11:15:55Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-03",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-04",
+          "login": "2025-12-04 11:57:35Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-05",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-06",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-08",
+          "login": "2025-12-08 11:29:35Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-09",
+          "login": "2025-12-09 08:13:05Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-10",
+          "login": "2025-12-10 08:04:49Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-11",
+          "login": "2025-12-11 07:09:50Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-12",
+          "login": "2025-12-12 07:43:05Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-13",
+          "login": "2025-12-13 07:36:42Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-15",
+          "login": "2025-12-15 11:04:04Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-16",
+          "login": "2025-12-16 10:10:58Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-17",
+          "login": "2025-12-17 09:39:32Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-18",
+          "login": "2025-12-18 09:53:41Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-19",
+          "login": "2025-12-19 10:42:40Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-20",
+          "login": "2025-12-20 09:44:19Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-22",
+          "login": "2025-12-22 10:38:17Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-23",
+          "login": "2025-12-23 10:45:30Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-24",
+          "login": "2025-12-24 10:38:54Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-26",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-27",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-29",
+          "login": "2025-12-29 10:21:51Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-30",
+          "login": "2025-12-30 10:09:44Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-31",
+          "login": "2025-12-31 10:03:57Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-02",
+          "login": "2026-01-02 10:38:56Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-03",
+          "login": "2026-01-03 10:38:35Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-05",
+          "login": "2026-01-05 10:13:03Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-06",
+          "login": "2026-01-06 10:29:46Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-07",
+          "login": "2026-01-07 09:49:52Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-08",
+          "login": "2026-01-08 10:32:15Z",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-09",
+          "login": "2026-01-09 10:18:09Z",
+          "logout": ""
+        }
+      ],
+      "premock": null,
+      "finalmock": null,
+      "extend_rc": false
+    },
+    {
+      "id": 2631938,
+      "batchplan": {
+        "id": 39796,
+        "name": "PAH-PFFGRD-A7",
+        "course": {
+          "id": 3363,
+          "name": "python full stack - weekday - fresher - offline",
+          "displayname": "python full stack"
+        },
+        "demobatch": false,
+        "created_at": "2025-11-11"
+      },
+      "subject": {
+        "id": 8418,
+        "name": "grooming - offline - weekday",
+        "displayname": "grooming"
+      },
+      "branch": {
+        "id": 104,
+        "name": "ahmedabad pyspiders"
+      },
+      "trainer": {
+        "id": 3088,
+        "name": "Shyam Sundar J S"
+      },
+      "mode_of_class": {
+        "id": 1,
+        "name": "offline"
+      },
+      "tentative_start": "2025-11-11T16:00:00Z",
+      "started_at": "2025-11-11T11:08:16.996718Z",
+      "dropout": true,
+      "repeater": false,
+      "demo": false,
+      "blocked": false,
+      "closed": false,
+      "regular_attended": 1,
+      "regular_taken": 15,
+      "presentation_attended": 0,
+      "presentation_taken": 0,
+      "details": [
+        {
+          "id": 1,
+          "date": "2025-12-04T13:29:24.638391003Z",
+          "days": 1,
+          "name": "before 10 days",
+          "given": false,
+          "class_count": 1
+        }
+      ],
+      "attendances": [
+        {
+          "date": "2025-11-11",
+          "sa_id": 0,
+          "att_id": 853239,
+          "status": 2
+        },
+        {
+          "date": "2025-11-27",
+          "sa_id": 0,
+          "att_id": 871188,
+          "status": 2
+        },
+        {
+          "date": "2025-12-02",
+          "sa_id": 0,
+          "att_id": 875658,
+          "status": 2
+        },
+        {
+          "date": "2025-12-03",
+          "sa_id": 0,
+          "att_id": 877166,
+          "status": 2
+        },
+        {
+          "date": "2025-12-04",
+          "sa_id": 32041072,
+          "att_id": 878204,
+          "status": 3
+        },
+        {
+          "date": "2025-12-12",
+          "sa_id": 0,
+          "att_id": 887951,
+          "status": 2
+        },
+        {
+          "date": "2025-12-16",
+          "sa_id": 0,
+          "att_id": 891725,
+          "status": 2
+        },
+        {
+          "date": "2025-12-17",
+          "sa_id": 0,
+          "att_id": 893011,
+          "status": 2
+        },
+        {
+          "date": "2025-12-18",
+          "sa_id": 0,
+          "att_id": 894336,
+          "status": 2
+        },
+        {
+          "date": "2025-12-19",
+          "sa_id": 0,
+          "att_id": 895587,
+          "status": 2
+        },
+        {
+          "date": "2025-12-23",
+          "sa_id": 0,
+          "att_id": 899239,
+          "status": 2
+        },
+        {
+          "date": "2025-12-24",
+          "sa_id": 0,
+          "att_id": 900560,
+          "status": 2
+        },
+        {
+          "date": "2026-01-03",
+          "sa_id": 0,
+          "att_id": 910898,
+          "status": 2
+        },
+        {
+          "date": "2026-01-07",
+          "sa_id": 0,
+          "att_id": 915451,
+          "status": 2
+        },
+        {
+          "date": "2026-01-08",
+          "sa_id": 0,
+          "att_id": 916880,
+          "status": 2
+        }
+      ],
+      "classdurations": [
+        {
+          "date": "2025-11-11",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-27",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-02",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-03",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-04",
+          "login": "2025-12-04 05:02:54Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-12",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-16",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-17",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-18",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-19",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-23",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-24",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-03",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-07",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-08",
+          "login": "",
+          "logout": ""
+        }
+      ],
+      "premock": null,
+      "finalmock": null,
+      "extend_rc": false
+    },
+    {
+      "id": 2523581,
+      "batchplan": {
+        "id": 37488,
+        "name": "PAH-PFFPTD-A17",
+        "course": {
+          "id": 3363,
+          "name": "python full stack - weekday - fresher - offline",
+          "displayname": "python full stack"
+        },
+        "demobatch": false,
+        "created_at": "2025-10-27"
+      },
+      "subject": {
+        "id": 8410,
+        "name": "python - offline - weekday",
+        "displayname": "python"
+      },
+      "branch": {
+        "id": 104,
+        "name": "ahmedabad pyspiders"
+      },
+      "trainer": {
+        "id": 3344,
+        "name": "Yashraj Suryakant Shilwant"
+      },
+      "mode_of_class": {
+        "id": 1,
+        "name": "offline"
+      },
+      "tentative_start": "2025-10-27T10:00:00Z",
+      "started_at": "2025-10-27T04:38:38.936412Z",
+      "dropout": true,
+      "repeater": false,
+      "demo": false,
+      "blocked": false,
+      "closed": false,
+      "regular_attended": 8,
+      "regular_taken": 64,
+      "presentation_attended": 0,
+      "presentation_taken": 0,
+      "details": [
+        {
+          "id": 1,
+          "date": "2025-10-28T13:07:10.16973272Z",
+          "days": 1,
+          "name": "before 10 days",
+          "given": false,
+          "class_count": 1
+        }
+      ],
+      "attendances": [
+        {
+          "date": "2025-10-27",
+          "sa_id": 0,
+          "att_id": 835885,
+          "status": 2
+        },
+        {
+          "date": "2025-10-28",
+          "sa_id": 30642611,
+          "att_id": 837738,
+          "status": 3
+        },
+        {
+          "date": "2025-10-29",
+          "sa_id": 0,
+          "att_id": 838388,
+          "status": 2
+        },
+        {
+          "date": "2025-10-30",
+          "sa_id": 0,
+          "att_id": 839487,
+          "status": 2
+        },
+        {
+          "date": "2025-10-31",
+          "sa_id": 30793356,
+          "att_id": 841509,
+          "status": 3
+        },
+        {
+          "date": "2025-11-01",
+          "sa_id": 30825561,
+          "att_id": 842651,
+          "status": 3
+        },
+        {
+          "date": "2025-11-03",
+          "sa_id": 30871163,
+          "att_id": 844090,
+          "status": 3
+        },
+        {
+          "date": "2025-11-04",
+          "sa_id": 0,
+          "att_id": 845372,
+          "status": 2
+        },
+        {
+          "date": "2025-11-05",
+          "sa_id": 30970739,
+          "att_id": 846677,
+          "status": 3
+        },
+        {
+          "date": "2025-11-06",
+          "sa_id": 31020265,
+          "att_id": 847981,
+          "status": 3
+        },
+        {
+          "date": "2025-11-07",
+          "sa_id": 31067214,
+          "att_id": 849240,
+          "status": 3
+        },
+        {
+          "date": "2025-11-08",
+          "sa_id": 31104064,
+          "att_id": 850394,
+          "status": 3
+        },
+        {
+          "date": "2025-11-10",
+          "sa_id": 0,
+          "att_id": 851919,
+          "status": 2
+        },
+        {
+          "date": "2025-11-11",
+          "sa_id": 0,
+          "att_id": 853231,
+          "status": 2
+        },
+        {
+          "date": "2025-11-12",
+          "sa_id": 0,
+          "att_id": 854495,
+          "status": 2
+        },
+        {
+          "date": "2025-11-13",
+          "sa_id": 0,
+          "att_id": 855807,
+          "status": 2
+        },
+        {
+          "date": "2025-11-14",
+          "sa_id": 0,
+          "att_id": 857019,
+          "status": 2
+        },
+        {
+          "date": "2025-11-15",
+          "sa_id": 0,
+          "att_id": 858256,
+          "status": 2
+        },
+        {
+          "date": "2025-11-17",
+          "sa_id": 0,
+          "att_id": 859729,
+          "status": 2
+        },
+        {
+          "date": "2025-11-18",
+          "sa_id": 0,
+          "att_id": 860979,
+          "status": 2
+        },
+        {
+          "date": "2025-11-19",
+          "sa_id": 0,
+          "att_id": 862238,
+          "status": 2
+        },
+        {
+          "date": "2025-11-20",
+          "sa_id": 0,
+          "att_id": 863548,
+          "status": 2
+        },
+        {
+          "date": "2025-11-21",
+          "sa_id": 0,
+          "att_id": 864817,
+          "status": 2
+        },
+        {
+          "date": "2025-11-22",
+          "sa_id": 0,
+          "att_id": 865957,
+          "status": 2
+        },
+        {
+          "date": "2025-11-24",
+          "sa_id": 0,
+          "att_id": 867399,
+          "status": 2
+        },
+        {
+          "date": "2025-11-25",
+          "sa_id": 0,
+          "att_id": 868642,
+          "status": 2
+        },
+        {
+          "date": "2025-11-26",
+          "sa_id": 0,
+          "att_id": 869908,
+          "status": 2
+        },
+        {
+          "date": "2025-11-27",
+          "sa_id": 0,
+          "att_id": 871177,
+          "status": 2
+        },
+        {
+          "date": "2025-11-28",
+          "sa_id": 0,
+          "att_id": 872474,
+          "status": 2
+        },
+        {
+          "date": "2025-11-29",
+          "sa_id": 0,
+          "att_id": 873583,
+          "status": 2
+        },
+        {
+          "date": "2025-12-01",
+          "sa_id": 0,
+          "att_id": 875074,
+          "status": 2
+        },
+        {
+          "date": "2025-12-02",
+          "sa_id": 0,
+          "att_id": 876373,
+          "status": 2
+        },
+        {
+          "date": "2025-12-03",
+          "sa_id": 0,
+          "att_id": 877572,
+          "status": 2
+        },
+        {
+          "date": "2025-12-04",
+          "sa_id": 0,
+          "att_id": 878853,
+          "status": 2
+        },
+        {
+          "date": "2025-12-05",
+          "sa_id": 0,
+          "att_id": 880125,
+          "status": 2
+        },
+        {
+          "date": "2025-12-06",
+          "sa_id": 0,
+          "att_id": 881251,
+          "status": 2
+        },
+        {
+          "date": "2025-12-08",
+          "sa_id": 0,
+          "att_id": 882726,
+          "status": 2
+        },
+        {
+          "date": "2025-12-09",
+          "sa_id": 0,
+          "att_id": 883507,
+          "status": 2
+        },
+        {
+          "date": "2025-12-10",
+          "sa_id": 0,
+          "att_id": 884828,
+          "status": 2
+        },
+        {
+          "date": "2025-12-11",
+          "sa_id": 0,
+          "att_id": 886240,
+          "status": 2
+        },
+        {
+          "date": "2025-12-12",
+          "sa_id": 0,
+          "att_id": 887525,
+          "status": 2
+        },
+        {
+          "date": "2025-12-13",
+          "sa_id": 0,
+          "att_id": 888729,
+          "status": 2
+        },
+        {
+          "date": "2025-12-15",
+          "sa_id": 0,
+          "att_id": 890167,
+          "status": 2
+        },
+        {
+          "date": "2025-12-16",
+          "sa_id": 0,
+          "att_id": 891436,
+          "status": 2
+        },
+        {
+          "date": "2025-12-17",
+          "sa_id": 0,
+          "att_id": 892767,
+          "status": 2
+        },
+        {
+          "date": "2025-12-18",
+          "sa_id": 0,
+          "att_id": 894035,
+          "status": 2
+        },
+        {
+          "date": "2025-12-19",
+          "sa_id": 0,
+          "att_id": 895329,
+          "status": 2
+        },
+        {
+          "date": "2025-12-20",
+          "sa_id": 0,
+          "att_id": 896539,
+          "status": 2
+        },
+        {
+          "date": "2025-12-22",
+          "sa_id": 0,
+          "att_id": 898031,
+          "status": 2
+        },
+        {
+          "date": "2025-12-23",
+          "sa_id": 0,
+          "att_id": 899362,
+          "status": 2
+        },
+        {
+          "date": "2025-12-24",
+          "sa_id": 0,
+          "att_id": 900549,
+          "status": 2
+        },
+        {
+          "date": "2025-12-26",
+          "sa_id": 0,
+          "att_id": 902693,
+          "status": 2
+        },
+        {
+          "date": "2025-12-27",
+          "sa_id": 0,
+          "att_id": 903982,
+          "status": 2
+        },
+        {
+          "date": "2025-12-29",
+          "sa_id": 0,
+          "att_id": 905371,
+          "status": 2
+        },
+        {
+          "date": "2025-12-30",
+          "sa_id": 0,
+          "att_id": 906696,
+          "status": 2
+        },
+        {
+          "date": "2025-12-31",
+          "sa_id": 0,
+          "att_id": 907967,
+          "status": 2
+        },
+        {
+          "date": "2026-01-02",
+          "sa_id": 0,
+          "att_id": 909646,
+          "status": 2
+        },
+        {
+          "date": "2026-01-03",
+          "sa_id": 0,
+          "att_id": 910905,
+          "status": 2
+        },
+        {
+          "date": "2026-01-05",
+          "sa_id": 0,
+          "att_id": 912440,
+          "status": 2
+        },
+        {
+          "date": "2026-01-06",
+          "sa_id": 0,
+          "att_id": 913802,
+          "status": 2
+        },
+        {
+          "date": "2026-01-07",
+          "sa_id": 0,
+          "att_id": 915203,
+          "status": 2
+        },
+        {
+          "date": "2026-01-08",
+          "sa_id": 0,
+          "att_id": 916634,
+          "status": 2
+        },
+        {
+          "date": "2026-01-09",
+          "sa_id": 0,
+          "att_id": 917964,
+          "status": 2
+        },
+        {
+          "date": "2026-01-10",
+          "sa_id": 0,
+          "att_id": 919281,
+          "status": 2
+        }
+      ],
+      "classdurations": [
+        {
+          "date": "2025-10-27",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-10-28",
+          "login": "2025-10-28 11:11:53Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-10-29",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-10-30",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-10-31",
+          "login": "2025-10-31 12:50:40Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-01",
+          "login": "2025-11-01 11:28:22Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-03",
+          "login": "2025-11-03 11:16:16Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-04",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-05",
+          "login": "2025-11-05 11:15:49Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-06",
+          "login": "2025-11-06 11:08:50Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-07",
+          "login": "2025-11-07 11:08:08Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-08",
+          "login": "2025-11-08 11:14:35Z",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-10",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-11",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-12",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-13",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-14",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-15",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-17",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-18",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-19",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-20",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-21",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-22",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-24",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-25",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-26",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-27",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-28",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-11-29",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-01",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-02",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-03",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-04",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-05",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-06",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-08",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-09",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-10",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-11",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-12",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-13",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-15",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-16",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-17",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-18",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-19",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-20",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-22",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-23",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-24",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-26",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-27",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-29",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-30",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2025-12-31",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-02",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-03",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-05",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-06",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-07",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-08",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-09",
+          "login": "",
+          "logout": ""
+        },
+        {
+          "date": "2026-01-10",
+          "login": "",
+          "logout": ""
+        }
+      ],
+      "premock": null,
+      "finalmock": null,
+      "extend_rc": false
+    }
+  ],
+  "dayscrossed": false,
+  "profilefilled": true,
+  "page": 0,
+  "size": 10,
+  "visible": 5,
+  "shelldays": 7,
+  "total": 5,
+  "summary": [
+    {
+      "subject": "manual testing",
+      "present": 9,
+      "absent": 1,
+      "total": 10,
+      "present_dates": [
+        "2025-12-30",
+        "2025-12-31",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-05",
+        "2026-01-06",
+        "2026-01-07",
+        "2026-01-08",
+        "2026-01-10"
+      ],
+      "absent_dates": [
+        "2026-01-09"
+      ]
+    },
+    {
+      "subject": "python",
+      "present": 10,
+      "absent": 21,
+      "total": 31,
+      "present_dates": [
+        "2025-12-04",
+        "2025-12-05",
+        "2025-12-06",
+        "2025-12-08",
+        "2025-12-17",
+        "2025-12-26",
+        "2025-12-27",
+        "2026-01-02",
+        "2026-01-07",
+        "2026-01-10"
+      ],
+      "absent_dates": [
+        "2025-12-09",
+        "2025-12-10",
+        "2025-12-11",
+        "2025-12-12",
+        "2025-12-13",
+        "2025-12-15",
+        "2025-12-16",
+        "2025-12-18",
+        "2025-12-19",
+        "2025-12-20",
+        "2025-12-22",
+        "2025-12-23",
+        "2025-12-24",
+        "2025-12-29",
+        "2025-12-30",
+        "2025-12-31",
+        "2026-01-03",
+        "2026-01-05",
+        "2026-01-06",
+        "2026-01-08",
+        "2026-01-09"
+      ]
+    },
+    {
+      "subject": "web technologies",
+      "present": 11,
+      "absent": 31,
+      "total": 42,
+      "present_dates": [
+        "2025-11-20",
+        "2025-11-21",
+        "2025-11-22",
+        "2025-11-24",
+        "2025-11-28",
+        "2025-12-01",
+        "2025-12-03",
+        "2025-12-05",
+        "2025-12-06",
+        "2025-12-26",
+        "2025-12-27"
+      ],
+      "absent_dates": [
+        "2025-11-25",
+        "2025-11-26",
+        "2025-11-27",
+        "2025-11-29",
+        "2025-12-02",
+        "2025-12-04",
+        "2025-12-08",
+        "2025-12-09",
+        "2025-12-10",
+        "2025-12-11",
+        "2025-12-12",
+        "2025-12-13",
+        "2025-12-15",
+        "2025-12-16",
+        "2025-12-17",
+        "2025-12-18",
+        "2025-12-19",
+        "2025-12-20",
+        "2025-12-22",
+        "2025-12-23",
+        "2025-12-24",
+        "2025-12-29",
+        "2025-12-30",
+        "2025-12-31",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-05",
+        "2026-01-06",
+        "2026-01-07",
+        "2026-01-08",
+        "2026-01-09"
+      ]
+    },
+    {
+      "subject": "grooming",
+      "present": 14,
+      "absent": 1,
+      "total": 15,
+      "present_dates": [
+        "2025-11-11",
+        "2025-11-27",
+        "2025-12-02",
+        "2025-12-03",
+        "2025-12-12",
+        "2025-12-16",
+        "2025-12-17",
+        "2025-12-18",
+        "2025-12-19",
+        "2025-12-23",
+        "2025-12-24",
+        "2026-01-03",
+        "2026-01-07",
+        "2026-01-08"
+      ],
+      "absent_dates": [
+        "2025-12-04"
+      ]
+    },
+    {
+      "subject": "python",
+      "present": 56,
+      "absent": 8,
+      "total": 64,
+      "present_dates": [
+        "2025-10-27",
+        "2025-10-29",
+        "2025-10-30",
+        "2025-11-04",
+        "2025-11-10",
+        "2025-11-11",
+        "2025-11-12",
+        "2025-11-13",
+        "2025-11-14",
+        "2025-11-15",
+        "2025-11-17",
+        "2025-11-18",
+        "2025-11-19",
+        "2025-11-20",
+        "2025-11-21",
+        "2025-11-22",
+        "2025-11-24",
+        "2025-11-25",
+        "2025-11-26",
+        "2025-11-27",
+        "2025-11-28",
+        "2025-11-29",
+        "2025-12-01",
+        "2025-12-02",
+        "2025-12-03",
+        "2025-12-04",
+        "2025-12-05",
+        "2025-12-06",
+        "2025-12-08",
+        "2025-12-09",
+        "2025-12-10",
+        "2025-12-11",
+        "2025-12-12",
+        "2025-12-13",
+        "2025-12-15",
+        "2025-12-16",
+        "2025-12-17",
+        "2025-12-18",
+        "2025-12-19",
+        "2025-12-20",
+        "2025-12-22",
+        "2025-12-23",
+        "2025-12-24",
+        "2025-12-26",
+        "2025-12-27",
+        "2025-12-29",
+        "2025-12-30",
+        "2025-12-31",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-05",
+        "2026-01-06",
+        "2026-01-07",
+        "2026-01-08",
+        "2026-01-09",
+        "2026-01-10"
+      ],
+      "absent_dates": [
+        "2025-10-28",
+        "2025-10-31",
+        "2025-11-01",
+        "2025-11-03",
+        "2025-11-05",
+        "2025-11-06",
+        "2025-11-07",
+        "2025-11-08"
+      ]
+    }
+  ]
+}
